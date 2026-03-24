@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gnago Aristide ASSIA — Développeur Frontend</title>
+    <meta name="description" content="Portfolio de Gnago Aristide ASSIA, développeur frontend passionné par le web moderne.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2b7bd4;
+            --primary-hover: #1e5fa3;
+            --text-dark: #1a2332;
+            --text-muted: #6b7a8d;
+            --bg-light: #f8f6f3;
+            --bg-gradient: linear-gradient(160deg, #f8f6f3 0%, #edf2f7 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Roboto", sans-serif;
+            color: var(--text-dark);
+        }
+
+        /* Navbar */
+        .navbar-custom {
+            background: transparent;
+            padding: 1.25rem 0;
+        }
+
+        .navbar-brand-custom {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .navbar-brand-custom span {
+            color: var(--primary-color);
+        }
+
+        .nav-link-custom {
+            color: var(--text-muted) !important;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-link-custom:hover {
+            color: var(--primary-color) !important;
+        }
+
+        /* Hero */
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-gradient);
+        }
+
+        .hero-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        .hero-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            line-height: 1.15;
+            letter-spacing: -1px;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-title .highlight {
+            color: var(--primary-color);
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 480px;
+            margin: 0 auto 2rem;
+            line-height: 1.7;
+        }
+
+        .btn-cta {
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 0.8rem 2.5rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 14px rgba(43, 123, 212, 0.3);
+        }
+
+        .btn-cta:hover {
+            background-color: var(--primary-hover);
+            color: #fff;
+            box-shadow: 0 6px 20px rgba(43, 123, 212, 0.4);
+            transform: translateY(-1px);
+        }
+
+        /* Animation */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 3.75rem;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .hero-title {
+                font-size: 4.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero-section">
+        <!-- Header -->
+        <nav class="navbar navbar-expand navbar-custom">
+            <div class="container">
+                <a class="navbar-brand-custom" href="#">GA<span>.</span></a>
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="fade-in-up">
+                <p class="hero-label">Bienvenue sur mon portfolio</p>
+                <h1 class="hero-title">
+                    Gnago Aristide <span class="highlight">ASSIA</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Développeur Frontend passionné par le web moderne
+                </p>
+                <a href="#" class="btn btn-cta">Voir mes projets</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
